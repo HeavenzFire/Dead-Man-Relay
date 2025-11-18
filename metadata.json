@@ -1,0 +1,5 @@
+{
+  "name": "Dead-Man Relay",
+  "description": "A web application to configure and monitor a digital dead-man switch. This system ensures that if you go inactive for a predefined period, your important data is automatically released to designated guardians, making your work non-erasable.",
+  "requestFramePermissions": []
+}
